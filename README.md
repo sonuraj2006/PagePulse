@@ -1,0 +1,132 @@
+# 🚀 Page Pulse
+
+A lightweight full-stack web application that analyzes a webpage and provides useful SEO and accessibility metrics.
+
+---
+
+## Features
+
+- Analyze any public website
+- HTTP Status Code
+- Response Time
+- Page Title
+- Meta Description
+- H1 Tag Count
+- Images Missing Alt Text
+- Approximate Word Count
+- Responsive UI
+- REST API using FastAPI
+
+---
+
+## Tech Stack
+
+### Backend
+- Python
+- FastAPI
+- Requests
+- BeautifulSoup
+- LXML
+
+### Frontend
+- HTML
+- CSS
+- JavaScript
+
+### Testing
+- Pytest
+
+---
+
+## Folder Structure
+
+```
+PagePulse/
+│
+├── backend/
+├── frontend/
+├── tests/
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
+
+---
+
+## Installation
+
+```bash
+git clone <repository>
+
+cd PagePulse
+
+python -m venv venv
+
+venv\Scripts\activate
+
+pip install -r requirements.txt
+
+uvicorn backend.main:app --reload
+```
+
+---
+
+## API Endpoint
+
+POST
+
+```
+/analyze
+```
+
+Example
+
+```json
+{
+    "url":"https://github.com"
+}
+```
+
+---
+
+## Example Response
+
+```json
+{
+  "http_status":200,
+  "response_time_seconds":1.5,
+  "page_title":"GitHub",
+  "meta_description":"...",
+  "h1_count":4,
+  "images_without_alt":17,
+  "approximate_word_count":1203
+}
+```
+
+---
+
+## Running Tests
+
+```bash
+python -m pytest
+```
+
+---
+
+## AI Usage
+
+AI tools (ChatGPT) were used to assist with:
+- Project planning
+- Code refactoring
+- UI improvements
+- README drafting
+
+All implementation, testing, debugging, and final verification were completed manually.
+
+---
+
+## Author
+
+**Sonuraj**
+
+Built as part of the Digital Heroes Software Development Internship Selection Task.
