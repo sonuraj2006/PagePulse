@@ -144,6 +144,23 @@ BeautifulSoup was selected because it provides a simple and reliable way to extr
 The project is organized into separate backend and frontend folders to improve maintainability. This structure keeps API logic independent from the user interface, making future development and deployment easier.
 
 ---
+## Live Demo
+
+Frontend:
+https://pagepulse-yvfp.onrender.com/
+
+API:
+https://pagepulse-yvfp.onrender.com/docs
+
+## Repository
+
+https://github.com/sonuraj2006/PagePulse
+
+# 🚀 Page Pulse
+
+![Python](https://img.shields.io/badge/Python-3.14-blue)
+
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green)
 
 ## Author
 
