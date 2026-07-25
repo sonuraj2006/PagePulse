@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="icon" href="favicon.ico">
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Page Pulse | Website Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+
+        <h1>🚀 Page Pulse</h1>
+
+        <p>
+            Analyze any website for basic SEO and accessibility metrics.
+        </p>
+
+    </header>
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="urlInput"
+            placeholder="https://example.com"
+        >
+
+        <button onclick="analyzeWebsite()">
+            Analyze
+        </button>
+
+    </div>
+
+    <div id="loading" class="loading hidden">
+
+        <div class="spinner"></div>
+
+        <p>Analyzing website...</p>
+
+    </div>
+
+    <div id="error" class="error hidden"></div>
+
+    <div id="result" class="hidden">
+
+        <h2>📊 Website Report</h2>
+        <p class="report-subtitle">
+Basic SEO and accessibility analysis generated in real time.
+</p>
+
+        <div class="report-grid">
+
+            <div class="report-card">
+                <h3>🌐 HTTP Status</h3>
+                <span id="status"></span>
+            </div>
+
+            <div class="report-card">
+                <h3>⚡ Response Time</h3>
+                <span id="time"></span>
+            </div>
+
+            <div class="report-card wide">
+                <h3>📄 Page Title</h3>
+                <span id="title"></span>
+            </div>
+
+            <div class="report-card wide">
+                <h3>🏷 Meta Description</h3>
+                <span id="meta"></span>
+            </div>
+
+            <div class="report-card">
+                <h3>📑 H1 Tags</h3>
+                <span id="h1"></span>
+            </div>
+
+            <div class="report-card">
+                <h3>🖼 Images Missing Alt</h3>
+                <span id="images"></span>
+            </div>
+
+            <div class="report-card">
+                <h3>📚 Word Count</h3>
+                <span id="words"></span>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+
+Built for
+
+<a href="https://digitalheroesco.com" target="_blank">
+
+Digital Heroes Training Task
+
+</a>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
