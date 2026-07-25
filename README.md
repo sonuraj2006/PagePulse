@@ -125,6 +125,26 @@ All implementation, testing, debugging, and final verification were completed ma
 
 ---
 
+## Design Decisions
+
+### 1. FastAPI for Backend
+
+I chose FastAPI because it provides automatic request validation using Pydantic, is lightweight, and offers excellent performance for building REST APIs.
+
+---
+
+### 2. BeautifulSoup for HTML Parsing
+
+BeautifulSoup was selected because it provides a simple and reliable way to extract HTML elements such as the page title, meta description, headings, and images while handling imperfect HTML gracefully.
+
+---
+
+### 3. Separate Backend and Frontend
+
+The project is organized into separate backend and frontend folders to improve maintainability. This structure keeps API logic independent from the user interface, making future development and deployment easier.
+
+---
+
 ## Author
 
 **Sonuraj**
